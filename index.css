@@ -32,6 +32,10 @@ li {
     cursor: pointer;
 }
 
+.align-right {
+    margin-left: auto;
+}
+
 
 .icon {
     width: 25px;
@@ -49,3 +53,27 @@ li {
 .item-img {
     width: 100%;
 }
+
+.item {
+    position:relative;
+}
+
+.img-banner {
+    position: absolute;
+    background-color: #cd6858;
+    color: whitesmoke;
+    padding: 10px;
+    top: 0;
+    left: 0;
+}
+
+button {
+    border: none;
+    background-color: #cd6858;
+    color: whitesmoke;
+    padding: 10px 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
